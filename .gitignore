@@ -19,3 +19,11 @@
 /fuel/app/logs/*/*/*
 /fuel/app/cache/*/*
 /fuel/app/config/crypt.php
+
+# JavaScript / Node
+node_modules/
+dist/
+build/
+.env
+.env.local
+*.log
